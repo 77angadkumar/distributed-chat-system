@@ -3,12 +3,26 @@
 #include "chat/ChatServer.hpp"
 
 #include <algorithm>
-#include <iostream>
+#include <cctype>
+#include <sstream>
 
 namespace chat {
+namespace {
+
+std::string trim_left(std::string value) {
+    value.erase(value.begin(), std::ranges::find_if(value, [](unsigned char character) {
+        return !std::isspace(character);
+    }));
+    return value;
+}
+
+}
 
 ClientSession::ClientSession(SocketHandle socket, ChatServer& server)
     : socket_(socket), server_(server) {}
+
+ClientSession::ClientSession(ChatServer& server, MessageWriter writer)
+    : server_(server), writer_(std::move(writer)) {}
 
 ClientSession::~ClientSession() {
     disconnect();
@@ -17,12 +31,7 @@ ClientSession::~ClientSession() {
 void ClientSession::run() {
     auto self = shared_from_this();
 
-    if (!login()) {
-        return;
-    }
-
-    server_.register_client(self);
-    send_message("Welcome, " + username_ + ". Type messages and press Enter.\n");
+    send_message("Welcome. Use /register <username> <password> or /login <username> <password>.\n");
 
     std::string line;
     while (receive_line(line)) {
@@ -30,7 +39,7 @@ void ClientSession::run() {
             continue;
         }
 
-        server_.broadcast(username_ + ": " + line + "\n", self);
+        handle_line(line);
     }
 
     server_.remove_client(self);
@@ -50,31 +59,100 @@ void ClientSession::disconnect() {
     }
 }
 
-const std::string& ClientSession::username() const {
+std::string ClientSession::username() const {
+    std::lock_guard lock(state_mutex_);
     return username_;
 }
 
-bool ClientSession::login() {
-    if (!send_all("Enter username: ")) {
-        return false;
+bool ClientSession::is_authenticated() const {
+    std::lock_guard lock(state_mutex_);
+    return !username_.empty();
+}
+
+void ClientSession::set_username(std::string username) {
+    std::lock_guard lock(state_mutex_);
+    username_ = std::move(username);
+}
+
+void ClientSession::clear_username() {
+    std::lock_guard lock(state_mutex_);
+    username_.clear();
+}
+
+void ClientSession::handle_line(const std::string& line) {
+    if (line.starts_with('/')) {
+        handle_command(line);
+        return;
     }
 
-    std::string name;
-    if (!receive_line(name)) {
-        return false;
+    if (!is_authenticated()) {
+        send_message("[ERROR] Login required\n");
+        return;
     }
 
-    name.erase(std::remove_if(name.begin(), name.end(), [](unsigned char c) {
-        return c == '\r' || c == '\n';
-    }), name.end());
+    auto self = shared_from_this();
+    server_.broadcast_chat(username() + ": " + line + "\n", self);
+}
 
-    if (name.empty()) {
-        send_all("Username cannot be empty.\n");
-        return false;
+void ClientSession::handle_command(const std::string& line) {
+    auto self = shared_from_this();
+    std::istringstream input(line);
+    std::string command;
+    input >> command;
+
+    if (command == "/register") {
+        std::string username;
+        std::string password;
+        input >> username >> password;
+        if (username.empty() || password.empty()) {
+            send_message("[ERROR] Usage: /register <username> <password>\n");
+            return;
+        }
+
+        send_message(server_.register_user(username, password));
+        return;
     }
 
-    username_ = name;
-    return true;
+    if (command == "/login") {
+        std::string username;
+        std::string password;
+        input >> username >> password;
+        if (username.empty() || password.empty()) {
+            send_message("[ERROR] Usage: /login <username> <password>\n");
+            return;
+        }
+
+        const auto response = server_.login_client(self, username, password);
+        send_message(response);
+        if (response.starts_with("[OK]")) {
+            server_.deliver_queued_messages(username, self);
+        }
+        return;
+    }
+
+    if (command == "/logout") {
+        send_message(server_.logout_client(self));
+        return;
+    }
+
+    if (command == "/users") {
+        send_message(server_.list_online_users());
+        return;
+    }
+
+    if (command == "/msg") {
+        std::string recipient;
+        input >> recipient;
+
+        std::string content;
+        std::getline(input, content);
+        content = trim_left(content);
+
+        send_message(server_.send_direct_message(self, recipient, content));
+        return;
+    }
+
+    send_message("[ERROR] Unknown command\n");
 }
 
 bool ClientSession::receive_line(std::string& line) {
@@ -98,6 +176,11 @@ bool ClientSession::receive_line(std::string& line) {
 }
 
 bool ClientSession::send_all(const std::string& message) {
+    if (writer_) {
+        writer_(message);
+        return true;
+    }
+
     const char* data = message.data();
     int remaining = static_cast<int>(message.size());
 

@@ -1,0 +1,246 @@
+Start testing: Jun 25 12:24 India Standard Time
+----------------------------------------------------------
+1/9 Testing: UserServiceTests.RegistersUserWithHashedPassword
+1/9 Test: UserServiceTests.RegistersUserWithHashedPassword
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.RegistersUserWithHashedPassword" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"UserServiceTests.RegistersUserWithHashedPassword" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = UserServiceTests.RegistersUserWithHashedPassword
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UserServiceTests
+[ RUN      ] UserServiceTests.RegistersUserWithHashedPassword
+[       OK ] UserServiceTests.RegistersUserWithHashedPassword (58 ms)
+[----------] 1 test from UserServiceTests (58 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (58 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.32 sec
+----------------------------------------------------------
+Test Passed.
+"UserServiceTests.RegistersUserWithHashedPassword" end time: Jun 25 12:24 India Standard Time
+"UserServiceTests.RegistersUserWithHashedPassword" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/9 Testing: UserServiceTests.RejectsDuplicateRegistration
+2/9 Test: UserServiceTests.RejectsDuplicateRegistration
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.RejectsDuplicateRegistration" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"UserServiceTests.RejectsDuplicateRegistration" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = UserServiceTests.RejectsDuplicateRegistration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UserServiceTests
+[ RUN      ] UserServiceTests.RejectsDuplicateRegistration
+[       OK ] UserServiceTests.RejectsDuplicateRegistration (5 ms)
+[----------] 1 test from UserServiceTests (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"UserServiceTests.RejectsDuplicateRegistration" end time: Jun 25 12:24 India Standard Time
+"UserServiceTests.RejectsDuplicateRegistration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/9 Testing: UserServiceTests.ValidatesPassword
+3/9 Test: UserServiceTests.ValidatesPassword
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.ValidatesPassword" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"UserServiceTests.ValidatesPassword" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = UserServiceTests.ValidatesPassword
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UserServiceTests
+[ RUN      ] UserServiceTests.ValidatesPassword
+[       OK ] UserServiceTests.ValidatesPassword (6 ms)
+[----------] 1 test from UserServiceTests (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"UserServiceTests.ValidatesPassword" end time: Jun 25 12:24 India Standard Time
+"UserServiceTests.ValidatesPassword" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/9 Testing: UserServiceTests.LoginLogoutTracksOnlineStatus
+4/9 Test: UserServiceTests.LoginLogoutTracksOnlineStatus
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.LoginLogoutTracksOnlineStatus" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"UserServiceTests.LoginLogoutTracksOnlineStatus" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = UserServiceTests.LoginLogoutTracksOnlineStatus
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UserServiceTests
+[ RUN      ] UserServiceTests.LoginLogoutTracksOnlineStatus
+[       OK ] UserServiceTests.LoginLogoutTracksOnlineStatus (10 ms)
+[----------] 1 test from UserServiceTests (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (10 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"UserServiceTests.LoginLogoutTracksOnlineStatus" end time: Jun 25 12:24 India Standard Time
+"UserServiceTests.LoginLogoutTracksOnlineStatus" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/9 Testing: SessionManagerTests.LoginAndLogoutTracksOnlineUsers
+5/9 Test: SessionManagerTests.LoginAndLogoutTracksOnlineUsers
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=SessionManagerTests.LoginAndLogoutTracksOnlineUsers" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SessionManagerTests.LoginAndLogoutTracksOnlineUsers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SessionManagerTests
+[ RUN      ] SessionManagerTests.LoginAndLogoutTracksOnlineUsers
+[       OK ] SessionManagerTests.LoginAndLogoutTracksOnlineUsers (7 ms)
+[----------] 1 test from SessionManagerTests (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" end time: Jun 25 12:24 India Standard Time
+"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/9 Testing: SessionManagerTests.PreventsDuplicateLogin
+6/9 Test: SessionManagerTests.PreventsDuplicateLogin
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=SessionManagerTests.PreventsDuplicateLogin" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"SessionManagerTests.PreventsDuplicateLogin" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SessionManagerTests.PreventsDuplicateLogin
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SessionManagerTests
+[ RUN      ] SessionManagerTests.PreventsDuplicateLogin
+[       OK ] SessionManagerTests.PreventsDuplicateLogin (10 ms)
+[----------] 1 test from SessionManagerTests (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (11 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"SessionManagerTests.PreventsDuplicateLogin" end time: Jun 25 12:24 India Standard Time
+"SessionManagerTests.PreventsDuplicateLogin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/9 Testing: DirectMessagingTests.DeliversDirectMessageToOnlineUser
+7/9 Test: DirectMessagingTests.DeliversDirectMessageToOnlineUser
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=DirectMessagingTests.DeliversDirectMessageToOnlineUser" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DirectMessagingTests.DeliversDirectMessageToOnlineUser" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DirectMessagingTests.DeliversDirectMessageToOnlineUser
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DirectMessagingTests
+[ RUN      ] DirectMessagingTests.DeliversDirectMessageToOnlineUser
+[       OK ] DirectMessagingTests.DeliversDirectMessageToOnlineUser (32 ms)
+[----------] 1 test from DirectMessagingTests (32 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (32 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"DirectMessagingTests.DeliversDirectMessageToOnlineUser" end time: Jun 25 12:24 India Standard Time
+"DirectMessagingTests.DeliversDirectMessageToOnlineUser" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/9 Testing: DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
+8/9 Test: DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DirectMessagingTests
+[ RUN      ] DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
+[       OK ] DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser (38 ms)
+[----------] 1 test from DirectMessagingTests (38 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (39 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" end time: Jun 25 12:24 India Standard Time
+"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/9 Testing: DirectMessagingTests.RejectsInvalidDirectMessageUsage
+9/9 Test: DirectMessagingTests.RejectsInvalidDirectMessageUsage
+Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=DirectMessagingTests.RejectsInvalidDirectMessageUsage" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DirectMessagingTests.RejectsInvalidDirectMessageUsage" start time: Jun 25 12:24 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DirectMessagingTests.RejectsInvalidDirectMessageUsage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DirectMessagingTests
+[ RUN      ] DirectMessagingTests.RejectsInvalidDirectMessageUsage
+[       OK ] DirectMessagingTests.RejectsInvalidDirectMessageUsage (17 ms)
+[----------] 1 test from DirectMessagingTests (17 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (17 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"DirectMessagingTests.RejectsInvalidDirectMessageUsage" end time: Jun 25 12:24 India Standard Time
+"DirectMessagingTests.RejectsInvalidDirectMessageUsage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jun 25 12:24 India Standard Time

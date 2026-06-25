@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-subbuild\CMakeFiles\ef31d2a65ec538f404efc43e168d5c5a\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7675788C-615A-3C61-B378-87AB35079A02}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

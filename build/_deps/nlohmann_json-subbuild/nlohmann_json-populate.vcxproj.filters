@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\a79cd8bd747eb7eaa71de33d9feaa417\nlohmann_json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\22cb6a0b2642b93c022927f520ff524d\nlohmann_json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\54eac127d121f92894b43f0b263d1356\nlohmann_json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-subbuild\CMakeFiles\nlohmann_json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9D9ADE02-80B4-3AF6-BBA9-8AF93D38F9FA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

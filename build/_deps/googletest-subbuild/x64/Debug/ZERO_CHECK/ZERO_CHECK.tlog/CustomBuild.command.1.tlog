@@ -1,0 +1,10 @@
+^C:\USERS\ANGAD RAM\ONEDRIVE\DOCUMENTS\CHAT SERVER\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\EF31D2A65EC538F404EFC43E168D5C5A\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-subbuild" "-BC:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-subbuild/googletest-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

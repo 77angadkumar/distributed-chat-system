@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/chat_tests_e3b0c442_RelWithDebInfo_tests.cmake")
+  include("C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/chat_tests_e3b0c442_RelWithDebInfo_tests.cmake")
+else()
+  add_test(chat_tests_NOT_BUILT chat_tests_NOT_BUILT)
+endif()

@@ -1,0 +1,10 @@
+^C:\USERS\ANGAD RAM\ONEDRIVE\DOCUMENTS\CHAT SERVER\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\54EAC127D121F92894B43F0B263D1356\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-subbuild" "-BC:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

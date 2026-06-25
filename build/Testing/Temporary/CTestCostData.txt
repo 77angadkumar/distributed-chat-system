@@ -1,0 +1,10 @@
+UserServiceTests.RegistersUserWithHashedPassword 3 0.106603
+UserServiceTests.RejectsDuplicateRegistration 3 0.0934158
+UserServiceTests.ValidatesPassword 3 0.0517979
+UserServiceTests.LoginLogoutTracksOnlineStatus 3 0.0573088
+SessionManagerTests.LoginAndLogoutTracksOnlineUsers 2 0.090872
+SessionManagerTests.PreventsDuplicateLogin 2 0.0941164
+DirectMessagingTests.DeliversDirectMessageToOnlineUser 3 0.0700316
+DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser 3 0.0761859
+DirectMessagingTests.RejectsInvalidDirectMessageUsage 3 0.0691455
+---
