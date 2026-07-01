@@ -152,6 +152,88 @@ void ClientSession::handle_command(const std::string& line) {
         return;
     }
 
+    if (command == "/create-group") {
+        std::string group_name;
+        input >> group_name;
+        if (group_name.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.create_group(self, group_name));
+        return;
+    }
+
+    if (command == "/join") {
+        std::string group_name;
+        input >> group_name;
+        if (group_name.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.join_group(self, group_name));
+        return;
+    }
+
+    if (command == "/leave") {
+        std::string group_name;
+        input >> group_name;
+        if (group_name.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.leave_group(self, group_name));
+        return;
+    }
+
+    if (command == "/groups") {
+        send_message(server_.list_groups());
+        return;
+    }
+
+    if (command == "/group-members") {
+        std::string group_name;
+        input >> group_name;
+        if (group_name.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.group_members(group_name));
+        return;
+    }
+
+    if (command == "/delete-group") {
+        std::string group_name;
+        input >> group_name;
+        if (group_name.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.delete_group(self, group_name));
+        return;
+    }
+
+    if (command == "/groupmsg") {
+        std::string group_name;
+        input >> group_name;
+
+        std::string content;
+        std::getline(input, content);
+        content = trim_left(content);
+
+        if (group_name.empty() || content.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.send_group_message(self, group_name, content));
+        return;
+    }
+
     send_message("[ERROR] Unknown command\n");
 }
 

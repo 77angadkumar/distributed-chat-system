@@ -1,5 +1,5 @@
 {
-  "tests": 9,
+  "tests": 18,
   "name": "AllTests",
   "testsuites": [
     {
@@ -62,6 +62,57 @@
           "name": "RejectsInvalidDirectMessageUsage",
           "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\DirectMessagingTests.cpp",
           "line": 74
+        }
+      ]
+    },
+    {
+      "name": "GroupServiceTests",
+      "tests": 9,
+      "testsuite": [
+        {
+          "name": "CreatesGroupWithOwnerAsMember",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 29
+        },
+        {
+          "name": "DetectsDuplicateGroup",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 39
+        },
+        {
+          "name": "JoinsAndPreventsDuplicateJoins",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 48
+        },
+        {
+          "name": "LeavesGroupAndDeletesWhenEmpty",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 60
+        },
+        {
+          "name": "DeletesGroupOnlyForOwner",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 69
+        },
+        {
+          "name": "ReturnsBroadcastRecipientsWithoutSender",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 84
+        },
+        {
+          "name": "RejectsBroadcastFromNonMember",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 98
+        },
+        {
+          "name": "HandlesConcurrentJoinsAndLeaves",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 109
+        },
+        {
+          "name": "ChatServerGroupMessageDeliversOnlyToOnlineMembers",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
+          "line": 146
         }
       ]
     }

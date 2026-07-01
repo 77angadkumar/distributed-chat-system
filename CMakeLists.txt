@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(ChatServerPhase2 VERSION 0.2.0 LANGUAGES CXX)
+project(ChatServerPhase3 VERSION 0.3.0 LANGUAGES CXX)
 
 include(FetchContent)
 include(CTest)
@@ -18,6 +18,8 @@ endif()
 add_library(chat_core STATIC
     src/ChatServer.cpp
     src/ClientSession.cpp
+    src/Group.cpp
+    src/GroupService.cpp
     src/SessionManager.cpp
     src/UserService.cpp
 )
@@ -53,6 +55,7 @@ if (BUILD_TESTING)
         tests/UserServiceTests.cpp
         tests/SessionManagerTests.cpp
         tests/DirectMessagingTests.cpp
+        tests/GroupServiceTests.cpp
     )
 
     target_link_libraries(chat_tests PRIVATE chat_core GTest::gtest_main)

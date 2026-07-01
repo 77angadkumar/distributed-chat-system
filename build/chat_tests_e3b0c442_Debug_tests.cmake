@@ -79,4 +79,85 @@ set_tests_properties([=[DirectMessagingTests.RejectsInvalidDirectMessageUsage]=]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
 )
-set(chat_tests_TESTS [==[UserServiceTests.RegistersUserWithHashedPassword]==] [==[UserServiceTests.RejectsDuplicateRegistration]==] [==[UserServiceTests.ValidatesPassword]==] [==[UserServiceTests.LoginLogoutTracksOnlineStatus]==] [==[SessionManagerTests.LoginAndLogoutTracksOnlineUsers]==] [==[SessionManagerTests.PreventsDuplicateLogin]==] [==[DirectMessagingTests.DeliversDirectMessageToOnlineUser]==] [==[DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser]==] [==[DirectMessagingTests.RejectsInvalidDirectMessageUsage]==])
+add_test([=[GroupServiceTests.CreatesGroupWithOwnerAsMember]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.CreatesGroupWithOwnerAsMember]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.CreatesGroupWithOwnerAsMember]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:29]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.DetectsDuplicateGroup]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.DetectsDuplicateGroup]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.DetectsDuplicateGroup]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:39]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.JoinsAndPreventsDuplicateJoins]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.JoinsAndPreventsDuplicateJoins]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.JoinsAndPreventsDuplicateJoins]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:48]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.LeavesGroupAndDeletesWhenEmpty]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.LeavesGroupAndDeletesWhenEmpty]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.LeavesGroupAndDeletesWhenEmpty]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:60]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.DeletesGroupOnlyForOwner]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.DeletesGroupOnlyForOwner]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.DeletesGroupOnlyForOwner]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:69]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:84]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.RejectsBroadcastFromNonMember]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.RejectsBroadcastFromNonMember]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.RejectsBroadcastFromNonMember]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:98]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.HandlesConcurrentJoinsAndLeaves]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.HandlesConcurrentJoinsAndLeaves]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.HandlesConcurrentJoinsAndLeaves]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:109]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers]=]  [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe]==] [==[--gtest_filter=GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp:146]==]
+    WORKING_DIRECTORY [==[C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(chat_tests_TESTS [==[UserServiceTests.RegistersUserWithHashedPassword]==] [==[UserServiceTests.RejectsDuplicateRegistration]==] [==[UserServiceTests.ValidatesPassword]==] [==[UserServiceTests.LoginLogoutTracksOnlineStatus]==] [==[SessionManagerTests.LoginAndLogoutTracksOnlineUsers]==] [==[SessionManagerTests.PreventsDuplicateLogin]==] [==[DirectMessagingTests.DeliversDirectMessageToOnlineUser]==] [==[DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser]==] [==[DirectMessagingTests.RejectsInvalidDirectMessageUsage]==] [==[GroupServiceTests.CreatesGroupWithOwnerAsMember]==] [==[GroupServiceTests.DetectsDuplicateGroup]==] [==[GroupServiceTests.JoinsAndPreventsDuplicateJoins]==] [==[GroupServiceTests.LeavesGroupAndDeletesWhenEmpty]==] [==[GroupServiceTests.DeletesGroupOnlyForOwner]==] [==[GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender]==] [==[GroupServiceTests.RejectsBroadcastFromNonMember]==] [==[GroupServiceTests.HandlesConcurrentJoinsAndLeaves]==] [==[GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers]==])

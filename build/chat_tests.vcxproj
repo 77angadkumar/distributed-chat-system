@@ -423,6 +423,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\UserServiceTests.cpp" />
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\SessionManagerTests.cpp" />
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\DirectMessagingTests.cpp" />
+    <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\GroupServiceTests.cpp" />
     <Natvis Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-src\nlohmann_json.natvis">
     </Natvis>
   </ItemGroup>

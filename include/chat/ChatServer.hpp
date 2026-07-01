@@ -1,6 +1,7 @@
 #pragma once
 
 #include "chat/Socket.hpp"
+#include "chat/GroupService.hpp"
 #include "chat/Message.hpp"
 #include "chat/SessionManager.hpp"
 #include "chat/UserService.hpp"
@@ -41,6 +42,14 @@ public:
     std::string send_direct_message(const std::shared_ptr<ClientSession>& sender, const std::string& recipient, const std::string& content);
     void deliver_queued_messages(const std::string& username, const std::shared_ptr<ClientSession>& client);
 
+    std::string create_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name);
+    std::string join_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name);
+    std::string leave_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name);
+    std::string list_groups() const;
+    std::string group_members(const std::string& group_name) const;
+    std::string delete_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name);
+    std::string send_group_message(const std::shared_ptr<ClientSession>& sender, const std::string& group_name, const std::string& content);
+
 private:
     void initialize_platform();
     void cleanup_platform();
@@ -57,6 +66,7 @@ private:
     std::vector<std::thread> client_threads_;
     UserService user_service_;
     SessionManager session_manager_;
+    GroupService group_service_;
     mutable std::mutex offline_messages_mutex_;
     std::unordered_map<std::string, std::vector<Message>> offline_messages_;
 };

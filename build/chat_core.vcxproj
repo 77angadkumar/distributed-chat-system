@@ -302,6 +302,8 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   <ItemGroup>
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\ChatServer.cpp" />
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\ClientSession.cpp" />
+    <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\Group.cpp" />
+    <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\GroupService.cpp" />
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\SessionManager.cpp" />
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\UserService.cpp" />
     <Natvis Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\nlohmann_json-src\nlohmann_json.natvis">

@@ -63,6 +63,7 @@ void ChatServer::register_client(const std::shared_ptr<ClientSession>& client) {
 void ChatServer::remove_client(const std::shared_ptr<ClientSession>& client) {
     const auto username = client->username();
     if (!username.empty()) {
+        group_service_.remove_user_from_all_groups(username);
         session_manager_.logout(username);
         user_service_.logout_user(username);
         client->clear_username();
@@ -141,6 +142,7 @@ std::string ChatServer::logout_client(const std::shared_ptr<ClientSession>& clie
 
     session_manager_.logout(username);
     user_service_.logout_user(username);
+    group_service_.remove_user_from_all_groups(username);
     client->clear_username();
     broadcast_chat("*** " + username + " left the chat ***\n", client);
     return "[OK] Logged out\n";
@@ -212,6 +214,127 @@ void ChatServer::deliver_queued_messages(const std::string& username, const std:
             "[DM from " + message.sender + " at " + message.timestamp + "] " + message.content + "\n"
         );
     }
+}
+
+std::string ChatServer::create_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name) {
+    const auto username = client->username();
+    if (username.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    std::string error;
+    if (!group_service_.create_group(group_name, username, error)) {
+        return error + "\n";
+    }
+
+    return "[OK] Group created: " + group_name + "\n";
+}
+
+std::string ChatServer::join_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name) {
+    const auto username = client->username();
+    if (username.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    std::string error;
+    if (!group_service_.join_group(group_name, username, error)) {
+        return error + "\n";
+    }
+
+    return "[OK] Joined group: " + group_name + "\n";
+}
+
+std::string ChatServer::leave_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name) {
+    const auto username = client->username();
+    if (username.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    std::string error;
+    if (!group_service_.leave_group(group_name, username, error)) {
+        return error + "\n";
+    }
+
+    return "[OK] Left group: " + group_name + "\n";
+}
+
+std::string ChatServer::list_groups() const {
+    const auto groups = group_service_.list_groups();
+    if (groups.empty()) {
+        return "[GROUPS] No groups\n";
+    }
+
+    std::ostringstream output;
+    output << "[GROUPS]";
+    for (const auto& group : groups) {
+        output << ' ' << group;
+    }
+    output << '\n';
+    return output.str();
+}
+
+std::string ChatServer::group_members(const std::string& group_name) const {
+    std::string error;
+    const auto members = group_service_.group_members(group_name, error);
+    if (!error.empty()) {
+        return error + "\n";
+    }
+
+    std::ostringstream output;
+    output << "[GROUP " << group_name << " MEMBERS]";
+    for (const auto& member : members) {
+        output << ' ' << member;
+    }
+    output << '\n';
+    return output.str();
+}
+
+std::string ChatServer::delete_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name) {
+    const auto username = client->username();
+    if (username.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    std::string error;
+    if (!group_service_.delete_group(group_name, username, error)) {
+        return error + "\n";
+    }
+
+    return "[OK] Group deleted: " + group_name + "\n";
+}
+
+std::string ChatServer::send_group_message(
+    const std::shared_ptr<ClientSession>& sender,
+    const std::string& group_name,
+    const std::string& content
+) {
+    const auto sender_name = sender->username();
+    if (sender_name.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    if (group_name.empty() || content.empty()) {
+        return "[ERROR] Invalid command syntax\n";
+    }
+
+    std::string error;
+    const auto recipients = group_service_.broadcast_recipients(group_name, sender_name, error);
+    if (!error.empty()) {
+        return error + "\n";
+    }
+
+    std::size_t delivered = 0;
+    const auto timestamp = current_timestamp();
+    const auto payload = "[GROUP " + group_name + " from " + sender_name + " at " + timestamp + "] " + content + "\n";
+
+    for (const auto& recipient : recipients) {
+        if (auto session = session_manager_.find_session(recipient)) {
+            session->send_message(payload);
+            ++delivered;
+        }
+    }
+
+    return "[ACK] Message sent to group " + group_name + " (" + std::to_string(delivered) + " members)\n";
 }
 
 void ChatServer::initialize_platform() {
