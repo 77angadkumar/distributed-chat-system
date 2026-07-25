@@ -39,6 +39,11 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-build/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/cmake_install.cmake")
 endif()
 

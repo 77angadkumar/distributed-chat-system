@@ -4,6 +4,7 @@
 
 #include <algorithm>
 #include <cctype>
+#include <charconv>
 #include <sstream>
 
 namespace chat {
@@ -14,6 +15,18 @@ std::string trim_left(std::string value) {
         return !std::isspace(character);
     }));
     return value;
+}
+
+std::size_t parse_limit_or_default(const std::string& value, std::size_t fallback) {
+    if (value.empty()) {
+        return fallback;
+    }
+
+    std::size_t limit = fallback;
+    const auto* begin = value.data();
+    const auto* end = value.data() + value.size();
+    const auto [_, error] = std::from_chars(begin, end, limit);
+    return error == std::errc{} && limit > 0 ? limit : fallback;
 }
 
 }
@@ -231,6 +244,43 @@ void ClientSession::handle_command(const std::string& line) {
         }
 
         send_message(server_.send_group_message(self, group_name, content));
+        return;
+    }
+
+    if (command == "/history") {
+        std::string username_or_limit;
+        std::string limit_value;
+        input >> username_or_limit >> limit_value;
+
+        if (username_or_limit.empty()) {
+            send_message(server_.history(self));
+            return;
+        }
+
+        const bool first_arg_is_number = std::ranges::all_of(username_or_limit, [](unsigned char character) {
+            return std::isdigit(character);
+        });
+
+        if (first_arg_is_number) {
+            send_message(server_.history(self, parse_limit_or_default(username_or_limit, 50)));
+            return;
+        }
+
+        send_message(server_.history_with_user(self, username_or_limit, parse_limit_or_default(limit_value, 50)));
+        return;
+    }
+
+    if (command == "/history-group") {
+        std::string group_name;
+        std::string limit_value;
+        input >> group_name >> limit_value;
+
+        if (group_name.empty()) {
+            send_message("[ERROR] Invalid command syntax\n");
+            return;
+        }
+
+        send_message(server_.group_history(group_name, parse_limit_or_default(limit_value, 50)));
         return;
     }
 

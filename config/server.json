@@ -1,0 +1,11 @@
+{
+  "Host": "0.0.0.0",
+  "Port": 5000,
+  "Database Host": "localhost",
+  "Database Port": 5432,
+  "Database Name": "chat_server",
+  "Database Username": "chat_user",
+  "Database Password": "chat_password",
+  "Redis Host": "localhost",
+  "Redis Port": 6379
+}

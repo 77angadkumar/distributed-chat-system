@@ -3,6 +3,7 @@
 	[
 		"C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/cmake_install.cmake",
 		"C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-build/cmake_install.cmake",
+		"C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-build/cmake_install.cmake",
 		"C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/cmake_install.cmake",
 		"C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/googlemock/cmake_install.cmake",
 		"C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/googletest/cmake_install.cmake"

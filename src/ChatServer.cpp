@@ -5,16 +5,34 @@
 #include <algorithm>
 #include <chrono>
 #include <ctime>
+#include <fstream>
 #include <iomanip>
 #include <iostream>
 #include <sstream>
 #include <stdexcept>
 #include <utility>
 
+#include <spdlog/spdlog.h>
+
 namespace chat {
 
 ChatServer::ChatServer(std::uint16_t port, std::filesystem::path user_storage_path)
-    : port_(port), user_service_(std::move(user_storage_path)) {
+    : port_(port),
+      user_service_(std::move(user_storage_path)),
+      group_service_(nullptr),
+      message_service_(nullptr) {
+    initialize_platform();
+    start_listening();
+}
+
+ChatServer::ChatServer(ServerConfig config)
+    : config_(std::move(config)),
+      database_(std::make_shared<DatabaseManager>(config_.database_connection_string())),
+      port_(config_.port),
+      user_service_(database_),
+      group_service_(database_),
+      message_service_(database_) {
+    initialize_database();
     initialize_platform();
     start_listening();
 }
@@ -189,6 +207,8 @@ std::string ChatServer::send_direct_message(
     };
 
     if (auto recipient_session = session_manager_.find_session(recipient)) {
+        std::string error;
+        message_service_.save_direct_message(message, true, error);
         recipient_session->send_message(
             "[DM from " + message.sender + " at " + message.timestamp + "] " + message.content + "\n"
         );
@@ -200,20 +220,16 @@ std::string ChatServer::send_direct_message(
 }
 
 void ChatServer::deliver_queued_messages(const std::string& username, const std::shared_ptr<ClientSession>& client) {
-    std::vector<Message> queued_messages;
-    {
-        std::lock_guard lock(offline_messages_mutex_);
-        if (auto messages = offline_messages_.find(username); messages != offline_messages_.end()) {
-            queued_messages = std::move(messages->second);
-            offline_messages_.erase(messages);
-        }
-    }
+    std::string error;
+    auto queued_messages = message_service_.load_offline_messages(username, error);
 
     for (const auto& message : queued_messages) {
         client->send_message(
             "[DM from " + message.sender + " at " + message.timestamp + "] " + message.content + "\n"
         );
     }
+
+    message_service_.mark_delivered(username, error);
 }
 
 std::string ChatServer::create_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name) {
@@ -325,6 +341,7 @@ std::string ChatServer::send_group_message(
 
     std::size_t delivered = 0;
     const auto timestamp = current_timestamp();
+    const Message message{sender_name, group_name, timestamp, content};
     const auto payload = "[GROUP " + group_name + " from " + sender_name + " at " + timestamp + "] " + content + "\n";
 
     for (const auto& recipient : recipients) {
@@ -334,7 +351,69 @@ std::string ChatServer::send_group_message(
         }
     }
 
+    std::string save_error;
+    message_service_.save_group_message(group_name, message, delivered > 0, save_error);
     return "[ACK] Message sent to group " + group_name + " (" + std::to_string(delivered) + " members)\n";
+}
+
+std::string ChatServer::history(const std::shared_ptr<ClientSession>& client, std::size_t limit) const {
+    const auto username = client->username();
+    if (username.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    std::string error;
+    const auto messages = message_service_.history(username, limit, error);
+    if (!error.empty()) {
+        return "[ERROR] Database unavailable\n";
+    }
+    return format_messages(messages);
+}
+
+std::string ChatServer::history_with_user(const std::shared_ptr<ClientSession>& client, const std::string& username, std::size_t limit) const {
+    const auto current_user = client->username();
+    if (current_user.empty()) {
+        return "[ERROR] Login required\n";
+    }
+
+    std::string error;
+    const auto messages = message_service_.history_with_user(current_user, username, limit, error);
+    if (!error.empty()) {
+        return "[ERROR] Database unavailable\n";
+    }
+    return format_messages(messages);
+}
+
+std::string ChatServer::group_history(const std::string& group_name, std::size_t limit) const {
+    std::string error;
+    const auto messages = message_service_.group_history(group_name, limit, error);
+    if (!error.empty()) {
+        return "[ERROR] Database unavailable\n";
+    }
+    return format_messages(messages);
+}
+
+void ChatServer::initialize_database() {
+    std::string error;
+    if (!database_->connect(error)) {
+        spdlog::warn("PostgreSQL unavailable; server will continue with in-memory fallback: {}", error);
+        return;
+    }
+
+    std::ifstream schema("database/schema.sql");
+    if (!schema) {
+        spdlog::warn("database/schema.sql not found; skipping schema initialization");
+        return;
+    }
+
+    std::ostringstream schema_sql;
+    schema_sql << schema.rdbuf();
+    if (!database_->initialize_schema(schema_sql.str(), error)) {
+        spdlog::error("Failed to initialize schema: {}", error);
+        return;
+    }
+
+    group_service_.load_from_database();
 }
 
 void ChatServer::initialize_platform() {
@@ -417,8 +496,25 @@ void ChatServer::accept_loop() {
 }
 
 void ChatServer::queue_message(const Message& message) {
-    std::lock_guard lock(offline_messages_mutex_);
-    offline_messages_[message.recipient].push_back(message);
+    std::string error;
+    message_service_.save_direct_message(message, false, error);
+}
+
+std::string ChatServer::format_messages(const std::vector<Message>& messages) {
+    if (messages.empty()) {
+        return "[HISTORY] No messages\n";
+    }
+
+    std::ostringstream output;
+    output << "[HISTORY]\n";
+    for (const auto& message : messages) {
+        output << '[' << message.timestamp << "] " << message.sender;
+        if (!message.recipient.empty()) {
+            output << " -> " << message.recipient;
+        }
+        output << ": " << message.content << '\n';
+    }
+    return output.str();
 }
 
 std::string ChatServer::current_timestamp() {

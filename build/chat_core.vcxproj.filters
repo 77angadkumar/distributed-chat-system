@@ -7,10 +7,19 @@
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\ClientSession.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\DatabaseManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\Group.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\GroupService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\MessageService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\ServerConfig.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\src\SessionManager.cpp">

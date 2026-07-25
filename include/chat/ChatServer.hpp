@@ -1,8 +1,11 @@
 #pragma once
 
 #include "chat/Socket.hpp"
+#include "chat/DatabaseManager.hpp"
 #include "chat/GroupService.hpp"
 #include "chat/Message.hpp"
+#include "chat/MessageService.hpp"
+#include "chat/ServerConfig.hpp"
 #include "chat/SessionManager.hpp"
 #include "chat/UserService.hpp"
 
@@ -13,7 +16,6 @@
 #include <mutex>
 #include <string>
 #include <thread>
-#include <unordered_map>
 #include <vector>
 
 namespace chat {
@@ -23,6 +25,7 @@ class ClientSession;
 class ChatServer {
 public:
     explicit ChatServer(std::uint16_t port, std::filesystem::path user_storage_path = "data/users.json");
+    explicit ChatServer(ServerConfig config);
     ~ChatServer();
 
     ChatServer(const ChatServer&) = delete;
@@ -49,15 +52,22 @@ public:
     std::string group_members(const std::string& group_name) const;
     std::string delete_group(const std::shared_ptr<ClientSession>& client, const std::string& group_name);
     std::string send_group_message(const std::shared_ptr<ClientSession>& sender, const std::string& group_name, const std::string& content);
+    std::string history(const std::shared_ptr<ClientSession>& client, std::size_t limit = 50) const;
+    std::string history_with_user(const std::shared_ptr<ClientSession>& client, const std::string& username, std::size_t limit = 50) const;
+    std::string group_history(const std::string& group_name, std::size_t limit = 50) const;
 
 private:
+    void initialize_database();
     void initialize_platform();
     void cleanup_platform();
     void start_listening();
     void accept_loop();
     void queue_message(const Message& message);
+    static std::string format_messages(const std::vector<Message>& messages);
     static std::string current_timestamp();
 
+    ServerConfig config_;
+    std::shared_ptr<DatabaseManager> database_;
     std::uint16_t port_;
     SocketHandle listen_socket_ = invalid_socket;
     std::atomic_bool running_{false};
@@ -67,8 +77,7 @@ private:
     UserService user_service_;
     SessionManager session_manager_;
     GroupService group_service_;
-    mutable std::mutex offline_messages_mutex_;
-    std::unordered_map<std::string, std::vector<Message>> offline_messages_;
+    MessageService message_service_;
 };
 
 }

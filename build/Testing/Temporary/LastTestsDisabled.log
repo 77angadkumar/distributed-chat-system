@@ -1,0 +1,5 @@
+19:DatabaseManagerTests.ConnectsToDatabase
+20:DatabaseManagerTests.RegistersAndAuthenticatesUser
+21:DatabaseManagerTests.PersistsMessagesAndHistory
+22:DatabaseManagerTests.PersistsGroups
+23:DatabaseManagerTests.RollsBackTransactions

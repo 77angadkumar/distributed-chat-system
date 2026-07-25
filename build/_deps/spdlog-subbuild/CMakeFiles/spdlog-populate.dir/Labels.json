@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/spdlog-populate"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/f5cdfc46b274300282eda1440fa386eb/spdlog-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/175f0420d8f5b66314aa1df99231a2e8/spdlog-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-subbuild/CMakeFiles/e3f40e3686f24d57113e95fc89d42c51/spdlog-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"spdlog-populate"
+		],
+		"name" : "spdlog-populate"
+	}
+}

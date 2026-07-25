@@ -12,6 +12,10 @@ C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/CMakeFiles/ZERO_CHECK.di
 C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-build/CMakeFiles/RUN_TESTS.dir
 C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-build/CMakeFiles/INSTALL.dir
 C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/nlohmann_json-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-build/CMakeFiles/spdlog.dir
+C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-build/CMakeFiles/INSTALL.dir
+C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/spdlog-build/CMakeFiles/ALL_BUILD.dir
 C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/CMakeFiles/RUN_TESTS.dir
 C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/CMakeFiles/INSTALL.dir
 C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/_deps/googletest-build/CMakeFiles/ALL_BUILD.dir

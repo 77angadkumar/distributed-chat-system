@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\e3f40e3686f24d57113e95fc89d42c51\spdlog-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\175f0420d8f5b66314aa1df99231a2e8\spdlog-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\f5cdfc46b274300282eda1440fa386eb\spdlog-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\spdlog-subbuild\CMakeFiles\spdlog-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{06E09435-3CFB-37A1-8297-F7BCD85AFA94}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

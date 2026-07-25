@@ -1,10 +1,10 @@
-Start testing: Jul 01 22:59 India Standard Time
+Start testing: Jul 23 23:07 India Standard Time
 ----------------------------------------------------------
-1/18 Testing: UserServiceTests.RegistersUserWithHashedPassword
-1/18 Test: UserServiceTests.RegistersUserWithHashedPassword
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.RegistersUserWithHashedPassword" "--gtest_also_run_disabled_tests"
+1/23 Testing: UserServiceTests.RegistersUserWithHashedPassword
+1/23 Test: UserServiceTests.RegistersUserWithHashedPassword
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=UserServiceTests.RegistersUserWithHashedPassword" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"UserServiceTests.RegistersUserWithHashedPassword" start time: Jul 01 22:59 India Standard Time
+"UserServiceTests.RegistersUserWithHashedPassword" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -13,25 +13,25 @@ Note: Google Test filter = UserServiceTests.RegistersUserWithHashedPassword
 [----------] Global test environment set-up.
 [----------] 1 test from UserServiceTests
 [ RUN      ] UserServiceTests.RegistersUserWithHashedPassword
-[       OK ] UserServiceTests.RegistersUserWithHashedPassword (152 ms)
-[----------] 1 test from UserServiceTests (152 ms total)
+[       OK ] UserServiceTests.RegistersUserWithHashedPassword (80 ms)
+[----------] 1 test from UserServiceTests (81 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (153 ms total)
+[==========] 1 test from 1 test suite ran. (81 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.50 sec
+Test time =   1.69 sec
 ----------------------------------------------------------
 Test Passed.
-"UserServiceTests.RegistersUserWithHashedPassword" end time: Jul 01 22:59 India Standard Time
-"UserServiceTests.RegistersUserWithHashedPassword" time elapsed: 00:00:00
+"UserServiceTests.RegistersUserWithHashedPassword" end time: Jul 23 23:07 India Standard Time
+"UserServiceTests.RegistersUserWithHashedPassword" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-2/18 Testing: UserServiceTests.RejectsDuplicateRegistration
-2/18 Test: UserServiceTests.RejectsDuplicateRegistration
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.RejectsDuplicateRegistration" "--gtest_also_run_disabled_tests"
+2/23 Testing: UserServiceTests.RejectsDuplicateRegistration
+2/23 Test: UserServiceTests.RejectsDuplicateRegistration
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=UserServiceTests.RejectsDuplicateRegistration" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"UserServiceTests.RejectsDuplicateRegistration" start time: Jul 01 22:59 India Standard Time
+"UserServiceTests.RejectsDuplicateRegistration" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -40,25 +40,25 @@ Note: Google Test filter = UserServiceTests.RejectsDuplicateRegistration
 [----------] Global test environment set-up.
 [----------] 1 test from UserServiceTests
 [ RUN      ] UserServiceTests.RejectsDuplicateRegistration
-[       OK ] UserServiceTests.RejectsDuplicateRegistration (18 ms)
-[----------] 1 test from UserServiceTests (18 ms total)
+[       OK ] UserServiceTests.RejectsDuplicateRegistration (5 ms)
+[----------] 1 test from UserServiceTests (5 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (18 ms total)
+[==========] 1 test from 1 test suite ran. (5 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.40 sec
+Test time =   0.39 sec
 ----------------------------------------------------------
 Test Passed.
-"UserServiceTests.RejectsDuplicateRegistration" end time: Jul 01 22:59 India Standard Time
+"UserServiceTests.RejectsDuplicateRegistration" end time: Jul 23 23:07 India Standard Time
 "UserServiceTests.RejectsDuplicateRegistration" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/18 Testing: UserServiceTests.ValidatesPassword
-3/18 Test: UserServiceTests.ValidatesPassword
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.ValidatesPassword" "--gtest_also_run_disabled_tests"
+3/23 Testing: UserServiceTests.ValidatesPassword
+3/23 Test: UserServiceTests.ValidatesPassword
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=UserServiceTests.ValidatesPassword" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"UserServiceTests.ValidatesPassword" start time: Jul 01 22:59 India Standard Time
+"UserServiceTests.ValidatesPassword" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -67,25 +67,25 @@ Note: Google Test filter = UserServiceTests.ValidatesPassword
 [----------] Global test environment set-up.
 [----------] 1 test from UserServiceTests
 [ RUN      ] UserServiceTests.ValidatesPassword
-[       OK ] UserServiceTests.ValidatesPassword (20 ms)
-[----------] 1 test from UserServiceTests (20 ms total)
+[       OK ] UserServiceTests.ValidatesPassword (13 ms)
+[----------] 1 test from UserServiceTests (14 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (20 ms total)
+[==========] 1 test from 1 test suite ran. (14 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.47 sec
+Test time =   0.35 sec
 ----------------------------------------------------------
 Test Passed.
-"UserServiceTests.ValidatesPassword" end time: Jul 01 22:59 India Standard Time
+"UserServiceTests.ValidatesPassword" end time: Jul 23 23:07 India Standard Time
 "UserServiceTests.ValidatesPassword" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/18 Testing: UserServiceTests.LoginLogoutTracksOnlineStatus
-4/18 Test: UserServiceTests.LoginLogoutTracksOnlineStatus
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=UserServiceTests.LoginLogoutTracksOnlineStatus" "--gtest_also_run_disabled_tests"
+4/23 Testing: UserServiceTests.LoginLogoutTracksOnlineStatus
+4/23 Test: UserServiceTests.LoginLogoutTracksOnlineStatus
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=UserServiceTests.LoginLogoutTracksOnlineStatus" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"UserServiceTests.LoginLogoutTracksOnlineStatus" start time: Jul 01 22:59 India Standard Time
+"UserServiceTests.LoginLogoutTracksOnlineStatus" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -94,25 +94,25 @@ Note: Google Test filter = UserServiceTests.LoginLogoutTracksOnlineStatus
 [----------] Global test environment set-up.
 [----------] 1 test from UserServiceTests
 [ RUN      ] UserServiceTests.LoginLogoutTracksOnlineStatus
-[       OK ] UserServiceTests.LoginLogoutTracksOnlineStatus (40 ms)
-[----------] 1 test from UserServiceTests (40 ms total)
+[       OK ] UserServiceTests.LoginLogoutTracksOnlineStatus (22 ms)
+[----------] 1 test from UserServiceTests (22 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (41 ms total)
+[==========] 1 test from 1 test suite ran. (22 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.49 sec
+Test time =   0.48 sec
 ----------------------------------------------------------
 Test Passed.
-"UserServiceTests.LoginLogoutTracksOnlineStatus" end time: Jul 01 22:59 India Standard Time
+"UserServiceTests.LoginLogoutTracksOnlineStatus" end time: Jul 23 23:07 India Standard Time
 "UserServiceTests.LoginLogoutTracksOnlineStatus" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/18 Testing: SessionManagerTests.LoginAndLogoutTracksOnlineUsers
-5/18 Test: SessionManagerTests.LoginAndLogoutTracksOnlineUsers
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=SessionManagerTests.LoginAndLogoutTracksOnlineUsers" "--gtest_also_run_disabled_tests"
+5/23 Testing: SessionManagerTests.LoginAndLogoutTracksOnlineUsers
+5/23 Test: SessionManagerTests.LoginAndLogoutTracksOnlineUsers
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=SessionManagerTests.LoginAndLogoutTracksOnlineUsers" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" start time: Jul 01 22:59 India Standard Time
+"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -121,25 +121,25 @@ Note: Google Test filter = SessionManagerTests.LoginAndLogoutTracksOnlineUsers
 [----------] Global test environment set-up.
 [----------] 1 test from SessionManagerTests
 [ RUN      ] SessionManagerTests.LoginAndLogoutTracksOnlineUsers
-[       OK ] SessionManagerTests.LoginAndLogoutTracksOnlineUsers (131 ms)
-[----------] 1 test from SessionManagerTests (131 ms total)
+[       OK ] SessionManagerTests.LoginAndLogoutTracksOnlineUsers (29 ms)
+[----------] 1 test from SessionManagerTests (30 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (131 ms total)
+[==========] 1 test from 1 test suite ran. (30 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.65 sec
+Test time =   0.57 sec
 ----------------------------------------------------------
 Test Passed.
-"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" end time: Jul 01 22:59 India Standard Time
+"SessionManagerTests.LoginAndLogoutTracksOnlineUsers" end time: Jul 23 23:07 India Standard Time
 "SessionManagerTests.LoginAndLogoutTracksOnlineUsers" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/18 Testing: SessionManagerTests.PreventsDuplicateLogin
-6/18 Test: SessionManagerTests.PreventsDuplicateLogin
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=SessionManagerTests.PreventsDuplicateLogin" "--gtest_also_run_disabled_tests"
+6/23 Testing: SessionManagerTests.PreventsDuplicateLogin
+6/23 Test: SessionManagerTests.PreventsDuplicateLogin
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=SessionManagerTests.PreventsDuplicateLogin" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"SessionManagerTests.PreventsDuplicateLogin" start time: Jul 01 22:59 India Standard Time
+"SessionManagerTests.PreventsDuplicateLogin" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -148,25 +148,25 @@ Note: Google Test filter = SessionManagerTests.PreventsDuplicateLogin
 [----------] Global test environment set-up.
 [----------] 1 test from SessionManagerTests
 [ RUN      ] SessionManagerTests.PreventsDuplicateLogin
-[       OK ] SessionManagerTests.PreventsDuplicateLogin (18 ms)
-[----------] 1 test from SessionManagerTests (18 ms total)
+[       OK ] SessionManagerTests.PreventsDuplicateLogin (12 ms)
+[----------] 1 test from SessionManagerTests (13 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (18 ms total)
+[==========] 1 test from 1 test suite ran. (13 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.27 sec
+Test time =   0.89 sec
 ----------------------------------------------------------
 Test Passed.
-"SessionManagerTests.PreventsDuplicateLogin" end time: Jul 01 22:59 India Standard Time
+"SessionManagerTests.PreventsDuplicateLogin" end time: Jul 23 23:07 India Standard Time
 "SessionManagerTests.PreventsDuplicateLogin" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-7/18 Testing: DirectMessagingTests.DeliversDirectMessageToOnlineUser
-7/18 Test: DirectMessagingTests.DeliversDirectMessageToOnlineUser
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=DirectMessagingTests.DeliversDirectMessageToOnlineUser" "--gtest_also_run_disabled_tests"
+7/23 Testing: DirectMessagingTests.DeliversDirectMessageToOnlineUser
+7/23 Test: DirectMessagingTests.DeliversDirectMessageToOnlineUser
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DirectMessagingTests.DeliversDirectMessageToOnlineUser" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"DirectMessagingTests.DeliversDirectMessageToOnlineUser" start time: Jul 01 22:59 India Standard Time
+"DirectMessagingTests.DeliversDirectMessageToOnlineUser" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -175,25 +175,25 @@ Note: Google Test filter = DirectMessagingTests.DeliversDirectMessageToOnlineUse
 [----------] Global test environment set-up.
 [----------] 1 test from DirectMessagingTests
 [ RUN      ] DirectMessagingTests.DeliversDirectMessageToOnlineUser
-[       OK ] DirectMessagingTests.DeliversDirectMessageToOnlineUser (89 ms)
-[----------] 1 test from DirectMessagingTests (89 ms total)
+[       OK ] DirectMessagingTests.DeliversDirectMessageToOnlineUser (55 ms)
+[----------] 1 test from DirectMessagingTests (55 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (89 ms total)
+[==========] 1 test from 1 test suite ran. (55 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.37 sec
+Test time =   0.35 sec
 ----------------------------------------------------------
 Test Passed.
-"DirectMessagingTests.DeliversDirectMessageToOnlineUser" end time: Jul 01 22:59 India Standard Time
+"DirectMessagingTests.DeliversDirectMessageToOnlineUser" end time: Jul 23 23:07 India Standard Time
 "DirectMessagingTests.DeliversDirectMessageToOnlineUser" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-8/18 Testing: DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
-8/18 Test: DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" "--gtest_also_run_disabled_tests"
+8/23 Testing: DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
+8/23 Test: DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" start time: Jul 01 22:59 India Standard Time
+"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -202,25 +202,25 @@ Note: Google Test filter = DirectMessagingTests.QueuesAndDeliversMessageForOffli
 [----------] Global test environment set-up.
 [----------] 1 test from DirectMessagingTests
 [ RUN      ] DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser
-[       OK ] DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser (56 ms)
-[----------] 1 test from DirectMessagingTests (56 ms total)
+[       OK ] DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser (30 ms)
+[----------] 1 test from DirectMessagingTests (30 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (56 ms total)
+[==========] 1 test from 1 test suite ran. (30 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.34 sec
+Test time =   0.33 sec
 ----------------------------------------------------------
 Test Passed.
-"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" end time: Jul 01 22:59 India Standard Time
+"DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" end time: Jul 23 23:07 India Standard Time
 "DirectMessagingTests.QueuesAndDeliversMessageForOfflineUser" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-9/18 Testing: DirectMessagingTests.RejectsInvalidDirectMessageUsage
-9/18 Test: DirectMessagingTests.RejectsInvalidDirectMessageUsage
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=DirectMessagingTests.RejectsInvalidDirectMessageUsage" "--gtest_also_run_disabled_tests"
+9/23 Testing: DirectMessagingTests.RejectsInvalidDirectMessageUsage
+9/23 Test: DirectMessagingTests.RejectsInvalidDirectMessageUsage
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DirectMessagingTests.RejectsInvalidDirectMessageUsage" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"DirectMessagingTests.RejectsInvalidDirectMessageUsage" start time: Jul 01 22:59 India Standard Time
+"DirectMessagingTests.RejectsInvalidDirectMessageUsage" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -229,25 +229,25 @@ Note: Google Test filter = DirectMessagingTests.RejectsInvalidDirectMessageUsage
 [----------] Global test environment set-up.
 [----------] 1 test from DirectMessagingTests
 [ RUN      ] DirectMessagingTests.RejectsInvalidDirectMessageUsage
-[       OK ] DirectMessagingTests.RejectsInvalidDirectMessageUsage (19 ms)
-[----------] 1 test from DirectMessagingTests (19 ms total)
+[       OK ] DirectMessagingTests.RejectsInvalidDirectMessageUsage (22 ms)
+[----------] 1 test from DirectMessagingTests (22 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (20 ms total)
+[==========] 1 test from 1 test suite ran. (22 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.37 sec
+Test time =   0.42 sec
 ----------------------------------------------------------
 Test Passed.
-"DirectMessagingTests.RejectsInvalidDirectMessageUsage" end time: Jul 01 22:59 India Standard Time
+"DirectMessagingTests.RejectsInvalidDirectMessageUsage" end time: Jul 23 23:07 India Standard Time
 "DirectMessagingTests.RejectsInvalidDirectMessageUsage" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-10/18 Testing: GroupServiceTests.CreatesGroupWithOwnerAsMember
-10/18 Test: GroupServiceTests.CreatesGroupWithOwnerAsMember
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.CreatesGroupWithOwnerAsMember" "--gtest_also_run_disabled_tests"
+10/23 Testing: GroupServiceTests.CreatesGroupWithOwnerAsMember
+10/23 Test: GroupServiceTests.CreatesGroupWithOwnerAsMember
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.CreatesGroupWithOwnerAsMember" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.CreatesGroupWithOwnerAsMember" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.CreatesGroupWithOwnerAsMember" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -256,25 +256,25 @@ Note: Google Test filter = GroupServiceTests.CreatesGroupWithOwnerAsMember
 [----------] Global test environment set-up.
 [----------] 1 test from GroupServiceTests
 [ RUN      ] GroupServiceTests.CreatesGroupWithOwnerAsMember
-[       OK ] GroupServiceTests.CreatesGroupWithOwnerAsMember (2 ms)
-[----------] 1 test from GroupServiceTests (2 ms total)
+[       OK ] GroupServiceTests.CreatesGroupWithOwnerAsMember (1 ms)
+[----------] 1 test from GroupServiceTests (1 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (2 ms total)
+[==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.20 sec
+Test time =   0.43 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.CreatesGroupWithOwnerAsMember" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.CreatesGroupWithOwnerAsMember" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.CreatesGroupWithOwnerAsMember" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-11/18 Testing: GroupServiceTests.DetectsDuplicateGroup
-11/18 Test: GroupServiceTests.DetectsDuplicateGroup
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.DetectsDuplicateGroup" "--gtest_also_run_disabled_tests"
+11/23 Testing: GroupServiceTests.DetectsDuplicateGroup
+11/23 Test: GroupServiceTests.DetectsDuplicateGroup
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.DetectsDuplicateGroup" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.DetectsDuplicateGroup" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.DetectsDuplicateGroup" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -283,25 +283,25 @@ Note: Google Test filter = GroupServiceTests.DetectsDuplicateGroup
 [----------] Global test environment set-up.
 [----------] 1 test from GroupServiceTests
 [ RUN      ] GroupServiceTests.DetectsDuplicateGroup
-[       OK ] GroupServiceTests.DetectsDuplicateGroup (1 ms)
+[       OK ] GroupServiceTests.DetectsDuplicateGroup (2 ms)
 [----------] 1 test from GroupServiceTests (2 ms total)
 
 [----------] Global test environment tear-down
 [==========] 1 test from 1 test suite ran. (2 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.39 sec
+Test time =   0.95 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.DetectsDuplicateGroup" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.DetectsDuplicateGroup" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.DetectsDuplicateGroup" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-12/18 Testing: GroupServiceTests.JoinsAndPreventsDuplicateJoins
-12/18 Test: GroupServiceTests.JoinsAndPreventsDuplicateJoins
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.JoinsAndPreventsDuplicateJoins" "--gtest_also_run_disabled_tests"
+12/23 Testing: GroupServiceTests.JoinsAndPreventsDuplicateJoins
+12/23 Test: GroupServiceTests.JoinsAndPreventsDuplicateJoins
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.JoinsAndPreventsDuplicateJoins" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.JoinsAndPreventsDuplicateJoins" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.JoinsAndPreventsDuplicateJoins" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -314,21 +314,21 @@ Note: Google Test filter = GroupServiceTests.JoinsAndPreventsDuplicateJoins
 [----------] 1 test from GroupServiceTests (1 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (2 ms total)
+[==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.45 sec
+Test time =   0.79 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.JoinsAndPreventsDuplicateJoins" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.JoinsAndPreventsDuplicateJoins" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.JoinsAndPreventsDuplicateJoins" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-13/18 Testing: GroupServiceTests.LeavesGroupAndDeletesWhenEmpty
-13/18 Test: GroupServiceTests.LeavesGroupAndDeletesWhenEmpty
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" "--gtest_also_run_disabled_tests"
+13/23 Testing: GroupServiceTests.LeavesGroupAndDeletesWhenEmpty
+13/23 Test: GroupServiceTests.LeavesGroupAndDeletesWhenEmpty
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -344,18 +344,18 @@ Note: Google Test filter = GroupServiceTests.LeavesGroupAndDeletesWhenEmpty
 [==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.45 sec
+Test time =   0.36 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.LeavesGroupAndDeletesWhenEmpty" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-14/18 Testing: GroupServiceTests.DeletesGroupOnlyForOwner
-14/18 Test: GroupServiceTests.DeletesGroupOnlyForOwner
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.DeletesGroupOnlyForOwner" "--gtest_also_run_disabled_tests"
+14/23 Testing: GroupServiceTests.DeletesGroupOnlyForOwner
+14/23 Test: GroupServiceTests.DeletesGroupOnlyForOwner
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.DeletesGroupOnlyForOwner" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.DeletesGroupOnlyForOwner" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.DeletesGroupOnlyForOwner" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -371,18 +371,18 @@ Note: Google Test filter = GroupServiceTests.DeletesGroupOnlyForOwner
 [==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.46 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.DeletesGroupOnlyForOwner" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.DeletesGroupOnlyForOwner" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.DeletesGroupOnlyForOwner" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-15/18 Testing: GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender
-15/18 Test: GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" "--gtest_also_run_disabled_tests"
+15/23 Testing: GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender
+15/23 Test: GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -395,21 +395,21 @@ Note: Google Test filter = GroupServiceTests.ReturnsBroadcastRecipientsWithoutSe
 [----------] 1 test from GroupServiceTests (1 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (2 ms total)
+[==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.43 sec
+Test time =   0.33 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.ReturnsBroadcastRecipientsWithoutSender" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-16/18 Testing: GroupServiceTests.RejectsBroadcastFromNonMember
-16/18 Test: GroupServiceTests.RejectsBroadcastFromNonMember
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.RejectsBroadcastFromNonMember" "--gtest_also_run_disabled_tests"
+16/23 Testing: GroupServiceTests.RejectsBroadcastFromNonMember
+16/23 Test: GroupServiceTests.RejectsBroadcastFromNonMember
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.RejectsBroadcastFromNonMember" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.RejectsBroadcastFromNonMember" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.RejectsBroadcastFromNonMember" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -422,21 +422,21 @@ Note: Google Test filter = GroupServiceTests.RejectsBroadcastFromNonMember
 [----------] 1 test from GroupServiceTests (1 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (2 ms total)
+[==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.38 sec
+Test time =   0.51 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.RejectsBroadcastFromNonMember" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.RejectsBroadcastFromNonMember" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.RejectsBroadcastFromNonMember" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-17/18 Testing: GroupServiceTests.HandlesConcurrentJoinsAndLeaves
-17/18 Test: GroupServiceTests.HandlesConcurrentJoinsAndLeaves
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.HandlesConcurrentJoinsAndLeaves" "--gtest_also_run_disabled_tests"
+17/23 Testing: GroupServiceTests.HandlesConcurrentJoinsAndLeaves
+17/23 Test: GroupServiceTests.HandlesConcurrentJoinsAndLeaves
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.HandlesConcurrentJoinsAndLeaves" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.HandlesConcurrentJoinsAndLeaves" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.HandlesConcurrentJoinsAndLeaves" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -445,25 +445,25 @@ Note: Google Test filter = GroupServiceTests.HandlesConcurrentJoinsAndLeaves
 [----------] Global test environment set-up.
 [----------] 1 test from GroupServiceTests
 [ RUN      ] GroupServiceTests.HandlesConcurrentJoinsAndLeaves
-[       OK ] GroupServiceTests.HandlesConcurrentJoinsAndLeaves (241 ms)
-[----------] 1 test from GroupServiceTests (241 ms total)
+[       OK ] GroupServiceTests.HandlesConcurrentJoinsAndLeaves (1011 ms)
+[----------] 1 test from GroupServiceTests (1011 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (241 ms total)
+[==========] 1 test from 1 test suite ran. (1012 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.49 sec
+Test time =   2.25 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.HandlesConcurrentJoinsAndLeaves" end time: Jul 01 22:59 India Standard Time
-"GroupServiceTests.HandlesConcurrentJoinsAndLeaves" time elapsed: 00:00:00
+"GroupServiceTests.HandlesConcurrentJoinsAndLeaves" end time: Jul 23 23:07 India Standard Time
+"GroupServiceTests.HandlesConcurrentJoinsAndLeaves" time elapsed: 00:00:02
 ----------------------------------------------------------
 
-18/18 Testing: GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers
-18/18 Test: GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers
-Command: "C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "--gtest_filter=GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" "--gtest_also_run_disabled_tests"
+18/23 Testing: GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers
+18/23 Test: GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
 Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
-"GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" start time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" start time: Jul 23 23:07 India Standard Time
 Output:
 ----------------------------------------------------------
 Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
@@ -472,18 +472,183 @@ Note: Google Test filter = GroupServiceTests.ChatServerGroupMessageDeliversOnlyT
 [----------] Global test environment set-up.
 [----------] 1 test from GroupServiceTests
 [ RUN      ] GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers
-[       OK ] GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers (110 ms)
-[----------] 1 test from GroupServiceTests (110 ms total)
+[       OK ] GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers (45 ms)
+[----------] 1 test from GroupServiceTests (45 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (110 ms total)
+[==========] 1 test from 1 test suite ran. (45 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.47 sec
+Test time =   0.29 sec
 ----------------------------------------------------------
 Test Passed.
-"GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" end time: Jul 01 22:59 India Standard Time
+"GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" end time: Jul 23 23:07 India Standard Time
 "GroupServiceTests.ChatServerGroupMessageDeliversOnlyToOnlineMembers" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Jul 01 22:59 India Standard Time
+19/23 Testing: DatabaseManagerTests.ConnectsToDatabase
+19/23 Test: DatabaseManagerTests.ConnectsToDatabase
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DatabaseManagerTests.ConnectsToDatabase" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DatabaseManagerTests.ConnectsToDatabase" start time: Jul 23 23:07 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DatabaseManagerTests.ConnectsToDatabase
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DatabaseManagerTests
+[ RUN      ] DatabaseManagerTests.ConnectsToDatabase
+C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\DatabaseManagerTests.cpp(44): Skipped
+CHAT_TEST_DATABASE_URL is not set or database is unavailable
+
+[  SKIPPED ] DatabaseManagerTests.ConnectsToDatabase (1 ms)
+[----------] 1 test from DatabaseManagerTests (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] DatabaseManagerTests.ConnectsToDatabase
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"DatabaseManagerTests.ConnectsToDatabase" end time: Jul 23 23:07 India Standard Time
+"DatabaseManagerTests.ConnectsToDatabase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/23 Testing: DatabaseManagerTests.RegistersAndAuthenticatesUser
+20/23 Test: DatabaseManagerTests.RegistersAndAuthenticatesUser
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DatabaseManagerTests.RegistersAndAuthenticatesUser" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DatabaseManagerTests.RegistersAndAuthenticatesUser" start time: Jul 23 23:07 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DatabaseManagerTests.RegistersAndAuthenticatesUser
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DatabaseManagerTests
+[ RUN      ] DatabaseManagerTests.RegistersAndAuthenticatesUser
+C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\DatabaseManagerTests.cpp(52): Skipped
+CHAT_TEST_DATABASE_URL is not set or database is unavailable
+
+[  SKIPPED ] DatabaseManagerTests.RegistersAndAuthenticatesUser (8 ms)
+[----------] 1 test from DatabaseManagerTests (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (9 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] DatabaseManagerTests.RegistersAndAuthenticatesUser
+<end of output>
+Test time =   0.50 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"DatabaseManagerTests.RegistersAndAuthenticatesUser" end time: Jul 23 23:07 India Standard Time
+"DatabaseManagerTests.RegistersAndAuthenticatesUser" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/23 Testing: DatabaseManagerTests.PersistsMessagesAndHistory
+21/23 Test: DatabaseManagerTests.PersistsMessagesAndHistory
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DatabaseManagerTests.PersistsMessagesAndHistory" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DatabaseManagerTests.PersistsMessagesAndHistory" start time: Jul 23 23:07 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DatabaseManagerTests.PersistsMessagesAndHistory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DatabaseManagerTests
+[ RUN      ] DatabaseManagerTests.PersistsMessagesAndHistory
+C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\DatabaseManagerTests.cpp(69): Skipped
+CHAT_TEST_DATABASE_URL is not set or database is unavailable
+
+[  SKIPPED ] DatabaseManagerTests.PersistsMessagesAndHistory (0 ms)
+[----------] 1 test from DatabaseManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] DatabaseManagerTests.PersistsMessagesAndHistory
+<end of output>
+Test time =   0.58 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"DatabaseManagerTests.PersistsMessagesAndHistory" end time: Jul 23 23:07 India Standard Time
+"DatabaseManagerTests.PersistsMessagesAndHistory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/23 Testing: DatabaseManagerTests.PersistsGroups
+22/23 Test: DatabaseManagerTests.PersistsGroups
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DatabaseManagerTests.PersistsGroups" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DatabaseManagerTests.PersistsGroups" start time: Jul 23 23:07 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DatabaseManagerTests.PersistsGroups
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DatabaseManagerTests
+[ RUN      ] DatabaseManagerTests.PersistsGroups
+C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\DatabaseManagerTests.cpp(86): Skipped
+CHAT_TEST_DATABASE_URL is not set or database is unavailable
+
+[  SKIPPED ] DatabaseManagerTests.PersistsGroups (0 ms)
+[----------] 1 test from DatabaseManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] DatabaseManagerTests.PersistsGroups
+<end of output>
+Test time =   0.90 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"DatabaseManagerTests.PersistsGroups" end time: Jul 23 23:07 India Standard Time
+"DatabaseManagerTests.PersistsGroups" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/23 Testing: DatabaseManagerTests.RollsBackTransactions
+23/23 Test: DatabaseManagerTests.RollsBackTransactions
+Command: "C:/Program Files/CMake/bin/cmake.exe" "-D" "TEST_EXECUTABLE=C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build/Debug/chat_tests.exe" "-D" "TEST_EXECUTOR=" "-D" "TEST_FILTER=DatabaseManagerTests.RollsBackTransactions" "-D" "TEST_XML_OUTPUT=" "-D" "TEST_EXTRA_ARGS=" "-P" "C:/Program Files/CMake/share/cmake-4.4/Modules/GoogleTest/LaunchTest.cmake"
+Directory: C:/Users/Angad Ram/OneDrive/Documents/Chat Server/build
+"DatabaseManagerTests.RollsBackTransactions" start time: Jul 23 23:07 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Angad Ram\OneDrive\Documents\Chat Server\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DatabaseManagerTests.RollsBackTransactions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DatabaseManagerTests
+[ RUN      ] DatabaseManagerTests.RollsBackTransactions
+C:\Users\Angad Ram\OneDrive\Documents\Chat Server\tests\DatabaseManagerTests.cpp(105): Skipped
+CHAT_TEST_DATABASE_URL is not set or database is unavailable
+
+[  SKIPPED ] DatabaseManagerTests.RollsBackTransactions (1 ms)
+[----------] 1 test from DatabaseManagerTests (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] DatabaseManagerTests.RollsBackTransactions
+<end of output>
+Test time =   0.66 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"DatabaseManagerTests.RollsBackTransactions" end time: Jul 23 23:07 India Standard Time
+"DatabaseManagerTests.RollsBackTransactions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 23 23:07 India Standard Time

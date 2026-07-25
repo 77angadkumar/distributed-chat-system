@@ -10,6 +10,11 @@
 
 namespace chat {
 
+GroupService::GroupService(std::shared_ptr<DatabaseManager> database)
+    : database_(std::move(database)) {
+    load_from_database();
+}
+
 bool GroupService::create_group(const std::string& group_name, const std::string& owner, std::string& error) {
     if (!is_valid_group_name(group_name)) {
         error = "[ERROR] Invalid command syntax";
@@ -19,6 +24,11 @@ bool GroupService::create_group(const std::string& group_name, const std::string
     std::unique_lock lock(mutex_);
     if (groups_.contains(group_name)) {
         error = "[ERROR] Group already exists";
+        return false;
+    }
+
+    if (database_ && database_->is_connected() && !database_->createGroup(group_name, owner, error)) {
+        error = error.find("duplicate") != std::string::npos ? "[ERROR] Group already exists" : "[ERROR] Database unavailable";
         return false;
     }
 
@@ -40,6 +50,11 @@ bool GroupService::delete_group(const std::string& group_name, const std::string
         return false;
     }
 
+    if (database_ && database_->is_connected() && !database_->deleteGroup(group_name, error)) {
+        error = "[ERROR] Database unavailable";
+        return false;
+    }
+
     delete_group_unlocked(group_name);
     return true;
 }
@@ -57,6 +72,12 @@ bool GroupService::join_group(const std::string& group_name, const std::string& 
         return false;
     }
 
+    if (database_ && database_->is_connected() && !database_->joinGroup(group_name, username, error)) {
+        group->second.removeMember(username);
+        error = "[ERROR] Database unavailable";
+        return false;
+    }
+
     user_groups_[username].insert(group_name);
     return true;
 }
@@ -71,6 +92,11 @@ bool GroupService::leave_group(const std::string& group_name, const std::string&
 
     if (!group->second.hasMember(username)) {
         error = "[ERROR] Not a member of this group";
+        return false;
+    }
+
+    if (database_ && database_->is_connected() && !database_->leaveGroup(group_name, username, error)) {
+        error = "[ERROR] Database unavailable";
         return false;
     }
 
@@ -156,6 +182,10 @@ void GroupService::remove_user_from_all_groups(const std::string& username) {
 
     const std::vector<std::string> group_names(joined->second.begin(), joined->second.end());
     for (const auto& group_name : group_names) {
+        if (database_ && database_->is_connected()) {
+            std::string error;
+            database_->leaveGroup(group_name, username, error);
+        }
         remove_member_unlocked(group_name, username);
     }
 }
@@ -230,6 +260,37 @@ void GroupService::repair_owner_unlocked(Group& group) {
     std::vector<std::string> members(group.members().begin(), group.members().end());
     std::sort(members.begin(), members.end());
     group.assignOwner(members.front());
+}
+
+void GroupService::load_from_database() {
+    if (!database_ || !database_->is_connected()) {
+        return;
+    }
+
+    std::string error;
+    const auto group_names = database_->loadGroups(error);
+    if (!error.empty()) {
+        return;
+    }
+
+    std::unique_lock lock(mutex_);
+    groups_.clear();
+    user_groups_.clear();
+
+    for (const auto& group_name : group_names) {
+        auto owner = database_->groupOwner(group_name, error);
+        if (!owner.has_value()) {
+            continue;
+        }
+
+        Group group(group_name, *owner, current_timestamp());
+        const auto members = database_->loadGroupMembers(group_name, error);
+        for (const auto& member : members) {
+            group.addMember(member);
+            user_groups_[member].insert(group_name);
+        }
+        groups_.emplace(group_name, std::move(group));
+    }
 }
 
 }

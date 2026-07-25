@@ -1,5 +1,5 @@
 {
-  "tests": 18,
+  "tests": 23,
   "name": "AllTests",
   "testsuites": [
     {
@@ -113,6 +113,37 @@
           "name": "ChatServerGroupMessageDeliversOnlyToOnlineMembers",
           "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\GroupServiceTests.cpp",
           "line": 146
+        }
+      ]
+    },
+    {
+      "name": "DatabaseManagerTests",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "ConnectsToDatabase",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\DatabaseManagerTests.cpp",
+          "line": 41
+        },
+        {
+          "name": "RegistersAndAuthenticatesUser",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\DatabaseManagerTests.cpp",
+          "line": 49
+        },
+        {
+          "name": "PersistsMessagesAndHistory",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\DatabaseManagerTests.cpp",
+          "line": 66
+        },
+        {
+          "name": "PersistsGroups",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\DatabaseManagerTests.cpp",
+          "line": 83
+        },
+        {
+          "name": "RollsBackTransactions",
+          "file": "C:\\Users\\Angad Ram\\OneDrive\\Documents\\Chat Server\\tests\\DatabaseManagerTests.cpp",
+          "line": 102
         }
       ]
     }

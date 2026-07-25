@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: distributed-chat-postgres
+    environment:
+      POSTGRES_DB: chat_server
+      POSTGRES_USER: chat_user
+      POSTGRES_PASSWORD: chat_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chat_user -d chat_server"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  chat_server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: distributed-chat-server
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./config/server.docker.json:/app/config/server.json:ro
+      - ./logs:/app/logs
+
+volumes:
+  postgres_data:

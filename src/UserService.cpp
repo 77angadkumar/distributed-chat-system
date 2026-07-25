@@ -142,6 +142,9 @@ UserService::UserService(std::filesystem::path storage_path)
     load();
 }
 
+UserService::UserService(std::shared_ptr<DatabaseManager> database)
+    : database_(std::move(database)) {}
+
 bool UserService::register_user(const std::string& username, const std::string& password, std::string& error) {
     if (!is_valid_username(username)) {
         error = "[ERROR] Invalid username";
@@ -151,6 +154,24 @@ bool UserService::register_user(const std::string& username, const std::string& 
     if (password.empty()) {
         error = "[ERROR] Password cannot be empty";
         return false;
+    }
+
+    if (database_ && database_->is_connected()) {
+        if (database_->user_exists(username, error)) {
+            error = "[ERROR] User already exists";
+            return false;
+        }
+
+        if (!error.empty()) {
+            error = "[ERROR] Database unavailable";
+            return false;
+        }
+
+        if (!database_->createUser(username, create_password_hash(password), error)) {
+            error = error.find("duplicate") != std::string::npos ? "[ERROR] User already exists" : "[ERROR] Database unavailable";
+            return false;
+        }
+        return true;
     }
 
     std::unique_lock lock(mutex_);
@@ -165,6 +186,23 @@ bool UserService::register_user(const std::string& username, const std::string& 
 }
 
 bool UserService::authenticate_user(const std::string& username, const std::string& password, std::string& error) const {
+    if (database_ && database_->is_connected()) {
+        const auto stored_hash = database_->password_hash_for_user(username, error);
+        if (!error.empty()) {
+            error = "[ERROR] Database unavailable";
+            return false;
+        }
+        if (!stored_hash.has_value()) {
+            error = "[ERROR] User not found";
+            return false;
+        }
+        if (!verify_password(password, *stored_hash)) {
+            error = "[ERROR] Invalid credentials";
+            return false;
+        }
+        return true;
+    }
+
     std::shared_lock lock(mutex_);
     const auto user = users_.find(username);
     if (user == users_.end()) {
@@ -181,6 +219,17 @@ bool UserService::authenticate_user(const std::string& username, const std::stri
 }
 
 bool UserService::login_user(const std::string& username, const std::string& password, std::string& error) {
+    if (database_ && database_->is_connected()) {
+        if (!authenticate_user(username, password, error)) {
+            return false;
+        }
+        if (!database_->setOnlineStatus(username, true, error)) {
+            error = "[ERROR] Database unavailable";
+            return false;
+        }
+        return true;
+    }
+
     std::unique_lock lock(mutex_);
     const auto user = users_.find(username);
     if (user == users_.end()) {
@@ -203,6 +252,12 @@ bool UserService::login_user(const std::string& username, const std::string& pas
 }
 
 void UserService::logout_user(const std::string& username) {
+    if (database_ && database_->is_connected()) {
+        std::string error;
+        database_->setOnlineStatus(username, false, error);
+        return;
+    }
+
     std::unique_lock lock(mutex_);
     if (auto user = users_.find(username); user != users_.end()) {
         user->second.online = false;
@@ -210,6 +265,11 @@ void UserService::logout_user(const std::string& username) {
 }
 
 bool UserService::user_exists(const std::string& username) const {
+    if (database_ && database_->is_connected()) {
+        std::string error;
+        return database_->user_exists(username, error);
+    }
+
     std::shared_lock lock(mutex_);
     return users_.contains(username);
 }
